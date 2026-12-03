@@ -25,7 +25,7 @@
         <div class="form-group">
             <label >
                 <span class="form-label">Phone Number</span>
-                <input type="number" placeholder="Phone Number..." spellcheck="false" class="text-input">
+                <input type="tel" name="phone" placeholder="Phone Number..." spellcheck="false" class="text-input">
             </label>
         </div>
         <div class="form-group">
@@ -70,7 +70,7 @@
         <div class="form-group">
             <label >
                 <span class="form-label">Profile Picture (Avatar)</span>
-                <input type="file" id="profile-picture" hidden>
+                <input type="file" id="profile-picture" name="avatar" accept="image/*" hidden>
             </label>
             <label for="profile-picture" class="form-avatar">
                 <img 
@@ -100,6 +100,6 @@
         <div class="form-group">
             <button class="btn submit-btn">Register</button>
         </div>
-    </>
+    </form>
 </body>
 </html>
