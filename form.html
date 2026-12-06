@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>form</title>
-    <link rel="stylesheet" href="./css/reset.css">
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
-<body>
+<body class="wrapper-form">
     <form action="" class="form" autocomplete="off">
-        <h1 class="form-heading">Register</h1>
+        <div class="form-heading">
+            <h1>Register</h1>
+            <p>Create your account to get started</p>
+        </div>
         <div class="form-group">
             <label >
                 <span class="form-label">Display Name</span>
@@ -42,18 +45,20 @@
         </div>
         <div class="form-gender">
             <label class="form-label">Gender</label>
-            <label>
-                Male
-                <input type="radio" name="gender" checked>
-            </label>
-            <label>
-                Female
-                <input type="radio" name="gender"  >
-            </label>
-            <label>
-                Other
-                <input type="radio" name="gender"  >
-            </label>
+            <span class="choose-gender">
+                <label>
+                    Male
+                    <input type="radio" name="gender" checked>
+                </label>
+                <label>
+                    Female
+                    <input type="radio" name="gender"  >
+                </label>
+                <label>
+                    Other
+                    <input type="radio" name="gender"  >
+                </label>
+            </span>
         </div>
         <div class="form-group">
             <label >
@@ -80,7 +85,7 @@
                     class="avatar-img">
             </label>
         </div>
-        <div class="form-group">
+        <div class="form-choose">
             <label class="form-label">Communication Preferences</label>
             <div class="form-vertial">
                 <label>
